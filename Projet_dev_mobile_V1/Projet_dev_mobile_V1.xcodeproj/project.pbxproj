@@ -1,0 +1,762 @@
+// !$*UTF8*$!
+{
+	archiveVersion = 1;
+	classes = {
+	};
+	objectVersion = 77;
+	objects = {
+
+/* Begin PBXBuildFile section */
+		EC1D8EE82DB9695300547C68 /* FirebaseAnalytics in Frameworks */ = {isa = PBXBuildFile; productRef = EC1D8EE72DB9695300547C68 /* FirebaseAnalytics */; };
+		EC1D8EEA2DB9695300547C68 /* FirebaseAnalyticsOnDeviceConversion in Frameworks */ = {isa = PBXBuildFile; productRef = EC1D8EE92DB9695300547C68 /* FirebaseAnalyticsOnDeviceConversion */; };
+		EC1D8EEC2DB9695300547C68 /* FirebaseAnalyticsWithoutAdIdSupport in Frameworks */ = {isa = PBXBuildFile; productRef = EC1D8EEB2DB9695300547C68 /* FirebaseAnalyticsWithoutAdIdSupport */; };
+		EC1D8EEE2DB9695300547C68 /* FirebaseAppCheck in Frameworks */ = {isa = PBXBuildFile; productRef = EC1D8EED2DB9695300547C68 /* FirebaseAppCheck */; };
+		EC1D8EF02DB9695300547C68 /* FirebaseCore in Frameworks */ = {isa = PBXBuildFile; productRef = EC1D8EEF2DB9695300547C68 /* FirebaseCore */; };
+		EC1D8EF22DB9695300547C68 /* FirebaseDatabase in Frameworks */ = {isa = PBXBuildFile; productRef = EC1D8EF12DB9695300547C68 /* FirebaseDatabase */; };
+		EC1D8EF42DB9695300547C68 /* FirebaseDynamicLinks in Frameworks */ = {isa = PBXBuildFile; productRef = EC1D8EF32DB9695300547C68 /* FirebaseDynamicLinks */; };
+		EC1D8EF62DB9695300547C68 /* FirebaseFirestore in Frameworks */ = {isa = PBXBuildFile; productRef = EC1D8EF52DB9695300547C68 /* FirebaseFirestore */; };
+		EC1D8EF82DB9695300547C68 /* FirebaseFirestoreCombine-Community in Frameworks */ = {isa = PBXBuildFile; productRef = EC1D8EF72DB9695300547C68 /* FirebaseFirestoreCombine-Community */; };
+		EC1D8EFA2DB9695300547C68 /* FirebaseFunctions in Frameworks */ = {isa = PBXBuildFile; productRef = EC1D8EF92DB9695300547C68 /* FirebaseFunctions */; };
+		EC1D8EFC2DB9695300547C68 /* FirebaseFunctionsCombine-Community in Frameworks */ = {isa = PBXBuildFile; productRef = EC1D8EFB2DB9695300547C68 /* FirebaseFunctionsCombine-Community */; };
+		EC1D8EFE2DB9695300547C68 /* FirebaseInAppMessaging-Beta in Frameworks */ = {isa = PBXBuildFile; productRef = EC1D8EFD2DB9695300547C68 /* FirebaseInAppMessaging-Beta */; };
+		EC1D8F002DB9695400547C68 /* FirebaseInstallations in Frameworks */ = {isa = PBXBuildFile; productRef = EC1D8EFF2DB9695300547C68 /* FirebaseInstallations */; };
+		EC1D8F022DB9695400547C68 /* FirebaseMLModelDownloader in Frameworks */ = {isa = PBXBuildFile; productRef = EC1D8F012DB9695400547C68 /* FirebaseMLModelDownloader */; };
+		EC1D8F042DB9695400547C68 /* FirebaseMessaging in Frameworks */ = {isa = PBXBuildFile; productRef = EC1D8F032DB9695400547C68 /* FirebaseMessaging */; };
+		EC1D8F062DB9695400547C68 /* FirebasePerformance in Frameworks */ = {isa = PBXBuildFile; productRef = EC1D8F052DB9695400547C68 /* FirebasePerformance */; };
+		EC1D8F082DB9695400547C68 /* FirebaseRemoteConfig in Frameworks */ = {isa = PBXBuildFile; productRef = EC1D8F072DB9695400547C68 /* FirebaseRemoteConfig */; };
+		EC1D8F0A2DB9695400547C68 /* FirebaseStorage in Frameworks */ = {isa = PBXBuildFile; productRef = EC1D8F092DB9695400547C68 /* FirebaseStorage */; };
+		EC1D8F0C2DB9695400547C68 /* FirebaseStorageCombine-Community in Frameworks */ = {isa = PBXBuildFile; productRef = EC1D8F0B2DB9695400547C68 /* FirebaseStorageCombine-Community */; };
+		EC1D8F0E2DB9695400547C68 /* FirebaseVertexAI in Frameworks */ = {isa = PBXBuildFile; productRef = EC1D8F0D2DB9695400547C68 /* FirebaseVertexAI */; };
+/* End PBXBuildFile section */
+
+/* Begin PBXContainerItemProxy section */
+		ECF0CAAB2DB14BDF002FAE4E /* PBXContainerItemProxy */ = {
+			isa = PBXContainerItemProxy;
+			containerPortal = ECF0CA8C2DB14BDE002FAE4E /* Project object */;
+			proxyType = 1;
+			remoteGlobalIDString = ECF0CA932DB14BDE002FAE4E;
+			remoteInfo = Projet_dev_mobile_V1;
+		};
+		ECF0CAB52DB14BDF002FAE4E /* PBXContainerItemProxy */ = {
+			isa = PBXContainerItemProxy;
+			containerPortal = ECF0CA8C2DB14BDE002FAE4E /* Project object */;
+			proxyType = 1;
+			remoteGlobalIDString = ECF0CA932DB14BDE002FAE4E;
+			remoteInfo = Projet_dev_mobile_V1;
+		};
+/* End PBXContainerItemProxy section */
+
+/* Begin PBXFileReference section */
+		ECF0CA942DB14BDE002FAE4E /* Projet_dev_mobile_V1.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = Projet_dev_mobile_V1.app; sourceTree = BUILT_PRODUCTS_DIR; };
+		ECF0CAAA2DB14BDF002FAE4E /* Projet_dev_mobile_V1Tests.xctest */ = {isa = PBXFileReference; explicitFileType = wrapper.cfbundle; includeInIndex = 0; path = Projet_dev_mobile_V1Tests.xctest; sourceTree = BUILT_PRODUCTS_DIR; };
+		ECF0CAB42DB14BDF002FAE4E /* Projet_dev_mobile_V1UITests.xctest */ = {isa = PBXFileReference; explicitFileType = wrapper.cfbundle; includeInIndex = 0; path = Projet_dev_mobile_V1UITests.xctest; sourceTree = BUILT_PRODUCTS_DIR; };
+/* End PBXFileReference section */
+
+/* Begin PBXFileSystemSynchronizedBuildFileExceptionSet section */
+		ECF0CABC2DB14BDF002FAE4E /* Exceptions for "Projet_dev_mobile_V1" folder in "Projet_dev_mobile_V1" target */ = {
+			isa = PBXFileSystemSynchronizedBuildFileExceptionSet;
+			membershipExceptions = (
+				.swift,
+				Info.plist,
+			);
+			target = ECF0CA932DB14BDE002FAE4E /* Projet_dev_mobile_V1 */;
+		};
+/* End PBXFileSystemSynchronizedBuildFileExceptionSet section */
+
+/* Begin PBXFileSystemSynchronizedGroupBuildPhaseMembershipExceptionSet section */
+		EC62C4492DB5418300BD6DA4 /* Exceptions for "Projet_dev_mobile_V1" folder in "Compile Sources" phase from "Projet_dev_mobile_V1" target */ = {
+			isa = PBXFileSystemSynchronizedGroupBuildPhaseMembershipExceptionSet;
+			buildPhase = ECF0CA902DB14BDE002FAE4E /* Sources */;
+			membershipExceptions = (
+				.swift,
+			);
+		};
+/* End PBXFileSystemSynchronizedGroupBuildPhaseMembershipExceptionSet section */
+
+/* Begin PBXFileSystemSynchronizedRootGroup section */
+		ECF0CA962DB14BDE002FAE4E /* Projet_dev_mobile_V1 */ = {
+			isa = PBXFileSystemSynchronizedRootGroup;
+			exceptions = (
+				ECF0CABC2DB14BDF002FAE4E /* Exceptions for "Projet_dev_mobile_V1" folder in "Projet_dev_mobile_V1" target */,
+				EC62C4492DB5418300BD6DA4 /* Exceptions for "Projet_dev_mobile_V1" folder in "Compile Sources" phase from "Projet_dev_mobile_V1" target */,
+			);
+			path = Projet_dev_mobile_V1;
+			sourceTree = "<group>";
+		};
+		ECF0CAAD2DB14BDF002FAE4E /* Projet_dev_mobile_V1Tests */ = {
+			isa = PBXFileSystemSynchronizedRootGroup;
+			path = Projet_dev_mobile_V1Tests;
+			sourceTree = "<group>";
+		};
+		ECF0CAB72DB14BDF002FAE4E /* Projet_dev_mobile_V1UITests */ = {
+			isa = PBXFileSystemSynchronizedRootGroup;
+			path = Projet_dev_mobile_V1UITests;
+			sourceTree = "<group>";
+		};
+/* End PBXFileSystemSynchronizedRootGroup section */
+
+/* Begin PBXFrameworksBuildPhase section */
+		ECF0CA912DB14BDE002FAE4E /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				EC1D8EF22DB9695300547C68 /* FirebaseDatabase in Frameworks */,
+				EC1D8EEE2DB9695300547C68 /* FirebaseAppCheck in Frameworks */,
+				EC1D8F002DB9695400547C68 /* FirebaseInstallations in Frameworks */,
+				EC1D8EF02DB9695300547C68 /* FirebaseCore in Frameworks */,
+				EC1D8F082DB9695400547C68 /* FirebaseRemoteConfig in Frameworks */,
+				EC1D8EF82DB9695300547C68 /* FirebaseFirestoreCombine-Community in Frameworks */,
+				EC1D8F0C2DB9695400547C68 /* FirebaseStorageCombine-Community in Frameworks */,
+				EC1D8EE82DB9695300547C68 /* FirebaseAnalytics in Frameworks */,
+				EC1D8F062DB9695400547C68 /* FirebasePerformance in Frameworks */,
+				EC1D8EEC2DB9695300547C68 /* FirebaseAnalyticsWithoutAdIdSupport in Frameworks */,
+				EC1D8EF62DB9695300547C68 /* FirebaseFirestore in Frameworks */,
+				EC1D8EFA2DB9695300547C68 /* FirebaseFunctions in Frameworks */,
+				EC1D8F0A2DB9695400547C68 /* FirebaseStorage in Frameworks */,
+				EC1D8EF42DB9695300547C68 /* FirebaseDynamicLinks in Frameworks */,
+				EC1D8EFC2DB9695300547C68 /* FirebaseFunctionsCombine-Community in Frameworks */,
+				EC1D8EEA2DB9695300547C68 /* FirebaseAnalyticsOnDeviceConversion in Frameworks */,
+				EC1D8F042DB9695400547C68 /* FirebaseMessaging in Frameworks */,
+				EC1D8F0E2DB9695400547C68 /* FirebaseVertexAI in Frameworks */,
+				EC1D8EFE2DB9695300547C68 /* FirebaseInAppMessaging-Beta in Frameworks */,
+				EC1D8F022DB9695400547C68 /* FirebaseMLModelDownloader in Frameworks */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		ECF0CAA72DB14BDF002FAE4E /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		ECF0CAB12DB14BDF002FAE4E /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXFrameworksBuildPhase section */
+
+/* Begin PBXGroup section */
+		ECF0CA8B2DB14BDE002FAE4E = {
+			isa = PBXGroup;
+			children = (
+				ECF0CA962DB14BDE002FAE4E /* Projet_dev_mobile_V1 */,
+				ECF0CAAD2DB14BDF002FAE4E /* Projet_dev_mobile_V1Tests */,
+				ECF0CAB72DB14BDF002FAE4E /* Projet_dev_mobile_V1UITests */,
+				ECF0CA952DB14BDE002FAE4E /* Products */,
+			);
+			sourceTree = "<group>";
+		};
+		ECF0CA952DB14BDE002FAE4E /* Products */ = {
+			isa = PBXGroup;
+			children = (
+				ECF0CA942DB14BDE002FAE4E /* Projet_dev_mobile_V1.app */,
+				ECF0CAAA2DB14BDF002FAE4E /* Projet_dev_mobile_V1Tests.xctest */,
+				ECF0CAB42DB14BDF002FAE4E /* Projet_dev_mobile_V1UITests.xctest */,
+			);
+			name = Products;
+			sourceTree = "<group>";
+		};
+/* End PBXGroup section */
+
+/* Begin PBXNativeTarget section */
+		ECF0CA932DB14BDE002FAE4E /* Projet_dev_mobile_V1 */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = ECF0CABD2DB14BDF002FAE4E /* Build configuration list for PBXNativeTarget "Projet_dev_mobile_V1" */;
+			buildPhases = (
+				ECF0CA902DB14BDE002FAE4E /* Sources */,
+				ECF0CA912DB14BDE002FAE4E /* Frameworks */,
+				ECF0CA922DB14BDE002FAE4E /* Resources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+			);
+			fileSystemSynchronizedGroups = (
+				ECF0CA962DB14BDE002FAE4E /* Projet_dev_mobile_V1 */,
+			);
+			name = Projet_dev_mobile_V1;
+			packageProductDependencies = (
+				EC1D8EE72DB9695300547C68 /* FirebaseAnalytics */,
+				EC1D8EE92DB9695300547C68 /* FirebaseAnalyticsOnDeviceConversion */,
+				EC1D8EEB2DB9695300547C68 /* FirebaseAnalyticsWithoutAdIdSupport */,
+				EC1D8EED2DB9695300547C68 /* FirebaseAppCheck */,
+				EC1D8EEF2DB9695300547C68 /* FirebaseCore */,
+				EC1D8EF12DB9695300547C68 /* FirebaseDatabase */,
+				EC1D8EF32DB9695300547C68 /* FirebaseDynamicLinks */,
+				EC1D8EF52DB9695300547C68 /* FirebaseFirestore */,
+				EC1D8EF72DB9695300547C68 /* FirebaseFirestoreCombine-Community */,
+				EC1D8EF92DB9695300547C68 /* FirebaseFunctions */,
+				EC1D8EFB2DB9695300547C68 /* FirebaseFunctionsCombine-Community */,
+				EC1D8EFD2DB9695300547C68 /* FirebaseInAppMessaging-Beta */,
+				EC1D8EFF2DB9695300547C68 /* FirebaseInstallations */,
+				EC1D8F012DB9695400547C68 /* FirebaseMLModelDownloader */,
+				EC1D8F032DB9695400547C68 /* FirebaseMessaging */,
+				EC1D8F052DB9695400547C68 /* FirebasePerformance */,
+				EC1D8F072DB9695400547C68 /* FirebaseRemoteConfig */,
+				EC1D8F092DB9695400547C68 /* FirebaseStorage */,
+				EC1D8F0B2DB9695400547C68 /* FirebaseStorageCombine-Community */,
+				EC1D8F0D2DB9695400547C68 /* FirebaseVertexAI */,
+			);
+			productName = Projet_dev_mobile_V1;
+			productReference = ECF0CA942DB14BDE002FAE4E /* Projet_dev_mobile_V1.app */;
+			productType = "com.apple.product-type.application";
+		};
+		ECF0CAA92DB14BDF002FAE4E /* Projet_dev_mobile_V1Tests */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = ECF0CAC22DB14BDF002FAE4E /* Build configuration list for PBXNativeTarget "Projet_dev_mobile_V1Tests" */;
+			buildPhases = (
+				ECF0CAA62DB14BDF002FAE4E /* Sources */,
+				ECF0CAA72DB14BDF002FAE4E /* Frameworks */,
+				ECF0CAA82DB14BDF002FAE4E /* Resources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+				ECF0CAAC2DB14BDF002FAE4E /* PBXTargetDependency */,
+			);
+			fileSystemSynchronizedGroups = (
+				ECF0CAAD2DB14BDF002FAE4E /* Projet_dev_mobile_V1Tests */,
+			);
+			name = Projet_dev_mobile_V1Tests;
+			packageProductDependencies = (
+			);
+			productName = Projet_dev_mobile_V1Tests;
+			productReference = ECF0CAAA2DB14BDF002FAE4E /* Projet_dev_mobile_V1Tests.xctest */;
+			productType = "com.apple.product-type.bundle.unit-test";
+		};
+		ECF0CAB32DB14BDF002FAE4E /* Projet_dev_mobile_V1UITests */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = ECF0CAC52DB14BDF002FAE4E /* Build configuration list for PBXNativeTarget "Projet_dev_mobile_V1UITests" */;
+			buildPhases = (
+				ECF0CAB02DB14BDF002FAE4E /* Sources */,
+				ECF0CAB12DB14BDF002FAE4E /* Frameworks */,
+				ECF0CAB22DB14BDF002FAE4E /* Resources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+				ECF0CAB62DB14BDF002FAE4E /* PBXTargetDependency */,
+			);
+			fileSystemSynchronizedGroups = (
+				ECF0CAB72DB14BDF002FAE4E /* Projet_dev_mobile_V1UITests */,
+			);
+			name = Projet_dev_mobile_V1UITests;
+			packageProductDependencies = (
+			);
+			productName = Projet_dev_mobile_V1UITests;
+			productReference = ECF0CAB42DB14BDF002FAE4E /* Projet_dev_mobile_V1UITests.xctest */;
+			productType = "com.apple.product-type.bundle.ui-testing";
+		};
+/* End PBXNativeTarget section */
+
+/* Begin PBXProject section */
+		ECF0CA8C2DB14BDE002FAE4E /* Project object */ = {
+			isa = PBXProject;
+			attributes = {
+				BuildIndependentTargetsInParallel = 1;
+				LastSwiftUpdateCheck = 1600;
+				LastUpgradeCheck = 1600;
+				TargetAttributes = {
+					ECF0CA932DB14BDE002FAE4E = {
+						CreatedOnToolsVersion = 16.0;
+					};
+					ECF0CAA92DB14BDF002FAE4E = {
+						CreatedOnToolsVersion = 16.0;
+						TestTargetID = ECF0CA932DB14BDE002FAE4E;
+					};
+					ECF0CAB32DB14BDF002FAE4E = {
+						CreatedOnToolsVersion = 16.0;
+						TestTargetID = ECF0CA932DB14BDE002FAE4E;
+					};
+				};
+			};
+			buildConfigurationList = ECF0CA8F2DB14BDE002FAE4E /* Build configuration list for PBXProject "Projet_dev_mobile_V1" */;
+			developmentRegion = en;
+			hasScannedForEncodings = 0;
+			knownRegions = (
+				en,
+				Base,
+			);
+			mainGroup = ECF0CA8B2DB14BDE002FAE4E;
+			minimizedProjectReferenceProxies = 1;
+			packageReferences = (
+				EC1D8EE62DB9695300547C68 /* XCRemoteSwiftPackageReference "firebase-ios-sdk" */,
+			);
+			preferredProjectObjectVersion = 77;
+			productRefGroup = ECF0CA952DB14BDE002FAE4E /* Products */;
+			projectDirPath = "";
+			projectRoot = "";
+			targets = (
+				ECF0CA932DB14BDE002FAE4E /* Projet_dev_mobile_V1 */,
+				ECF0CAA92DB14BDF002FAE4E /* Projet_dev_mobile_V1Tests */,
+				ECF0CAB32DB14BDF002FAE4E /* Projet_dev_mobile_V1UITests */,
+			);
+		};
+/* End PBXProject section */
+
+/* Begin PBXResourcesBuildPhase section */
+		ECF0CA922DB14BDE002FAE4E /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		ECF0CAA82DB14BDF002FAE4E /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		ECF0CAB22DB14BDF002FAE4E /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXResourcesBuildPhase section */
+
+/* Begin PBXSourcesBuildPhase section */
+		ECF0CA902DB14BDE002FAE4E /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		ECF0CAA62DB14BDF002FAE4E /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		ECF0CAB02DB14BDF002FAE4E /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXSourcesBuildPhase section */
+
+/* Begin PBXTargetDependency section */
+		ECF0CAAC2DB14BDF002FAE4E /* PBXTargetDependency */ = {
+			isa = PBXTargetDependency;
+			target = ECF0CA932DB14BDE002FAE4E /* Projet_dev_mobile_V1 */;
+			targetProxy = ECF0CAAB2DB14BDF002FAE4E /* PBXContainerItemProxy */;
+		};
+		ECF0CAB62DB14BDF002FAE4E /* PBXTargetDependency */ = {
+			isa = PBXTargetDependency;
+			target = ECF0CA932DB14BDE002FAE4E /* Projet_dev_mobile_V1 */;
+			targetProxy = ECF0CAB52DB14BDF002FAE4E /* PBXContainerItemProxy */;
+		};
+/* End PBXTargetDependency section */
+
+/* Begin XCBuildConfiguration section */
+		ECF0CABE2DB14BDF002FAE4E /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_TEAM = 5K8RZD9SFK;
+				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_FILE = Projet_dev_mobile_V1/Info.plist;
+				INFOPLIST_KEY_UIApplicationSupportsIndirectInputEvents = YES;
+				INFOPLIST_KEY_UILaunchStoryboardName = LaunchScreen;
+				INFOPLIST_KEY_UIMainStoryboardFile = Main;
+				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPad = "UIInterfaceOrientationPortrait UIInterfaceOrientationPortraitUpsideDown UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
+				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPhone = "UIInterfaceOrientationPortrait UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = "aaa.Projet-dev-mobile-V1";
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SWIFT_EMIT_LOC_STRINGS = YES;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+			};
+			name = Debug;
+		};
+		ECF0CABF2DB14BDF002FAE4E /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_TEAM = 5K8RZD9SFK;
+				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_FILE = Projet_dev_mobile_V1/Info.plist;
+				INFOPLIST_KEY_UIApplicationSupportsIndirectInputEvents = YES;
+				INFOPLIST_KEY_UILaunchStoryboardName = LaunchScreen;
+				INFOPLIST_KEY_UIMainStoryboardFile = Main;
+				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPad = "UIInterfaceOrientationPortrait UIInterfaceOrientationPortraitUpsideDown UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
+				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPhone = "UIInterfaceOrientationPortrait UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = "aaa.Projet-dev-mobile-V1";
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SWIFT_EMIT_LOC_STRINGS = YES;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+			};
+			name = Release;
+		};
+		ECF0CAC02DB14BDF002FAE4E /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				ASSETCATALOG_COMPILER_GENERATE_SWIFT_ASSET_SYMBOL_EXTENSIONS = YES;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++20";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				COPY_PHASE_STRIP = NO;
+				DEBUG_INFORMATION_FORMAT = dwarf;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				ENABLE_TESTABILITY = YES;
+				ENABLE_USER_SCRIPT_SANDBOXING = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu17;
+				GCC_DYNAMIC_NO_PIC = NO;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_OPTIMIZATION_LEVEL = 0;
+				GCC_PREPROCESSOR_DEFINITIONS = (
+					"DEBUG=1",
+					"$(inherited)",
+				);
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 18.0;
+				LOCALIZATION_PREFERS_STRING_CATALOGS = YES;
+				MTL_ENABLE_DEBUG_INFO = INCLUDE_SOURCE;
+				MTL_FAST_MATH = YES;
+				ONLY_ACTIVE_ARCH = YES;
+				SDKROOT = iphoneos;
+				SWIFT_ACTIVE_COMPILATION_CONDITIONS = "DEBUG $(inherited)";
+				SWIFT_OPTIMIZATION_LEVEL = "-Onone";
+			};
+			name = Debug;
+		};
+		ECF0CAC12DB14BDF002FAE4E /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				ASSETCATALOG_COMPILER_GENERATE_SWIFT_ASSET_SYMBOL_EXTENSIONS = YES;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++20";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				COPY_PHASE_STRIP = NO;
+				DEBUG_INFORMATION_FORMAT = "dwarf-with-dsym";
+				ENABLE_NS_ASSERTIONS = NO;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				ENABLE_USER_SCRIPT_SANDBOXING = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu17;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 18.0;
+				LOCALIZATION_PREFERS_STRING_CATALOGS = YES;
+				MTL_ENABLE_DEBUG_INFO = NO;
+				MTL_FAST_MATH = YES;
+				SDKROOT = iphoneos;
+				SWIFT_COMPILATION_MODE = wholemodule;
+				VALIDATE_PRODUCT = YES;
+			};
+			name = Release;
+		};
+		ECF0CAC32DB14BDF002FAE4E /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				BUNDLE_LOADER = "$(TEST_HOST)";
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				GENERATE_INFOPLIST_FILE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 18.0;
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = "aaa.Projet-dev-mobile-V1Tests";
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SWIFT_EMIT_LOC_STRINGS = NO;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+				TEST_HOST = "$(BUILT_PRODUCTS_DIR)/Projet_dev_mobile_V1.app/$(BUNDLE_EXECUTABLE_FOLDER_PATH)/Projet_dev_mobile_V1";
+			};
+			name = Debug;
+		};
+		ECF0CAC42DB14BDF002FAE4E /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				BUNDLE_LOADER = "$(TEST_HOST)";
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				GENERATE_INFOPLIST_FILE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 18.0;
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = "aaa.Projet-dev-mobile-V1Tests";
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SWIFT_EMIT_LOC_STRINGS = NO;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+				TEST_HOST = "$(BUILT_PRODUCTS_DIR)/Projet_dev_mobile_V1.app/$(BUNDLE_EXECUTABLE_FOLDER_PATH)/Projet_dev_mobile_V1";
+			};
+			name = Release;
+		};
+		ECF0CAC62DB14BDF002FAE4E /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				GENERATE_INFOPLIST_FILE = YES;
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = "aaa.Projet-dev-mobile-V1UITests";
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SWIFT_EMIT_LOC_STRINGS = NO;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+				TEST_TARGET_NAME = Projet_dev_mobile_V1;
+			};
+			name = Debug;
+		};
+		ECF0CAC72DB14BDF002FAE4E /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				GENERATE_INFOPLIST_FILE = YES;
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = "aaa.Projet-dev-mobile-V1UITests";
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SWIFT_EMIT_LOC_STRINGS = NO;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+				TEST_TARGET_NAME = Projet_dev_mobile_V1;
+			};
+			name = Release;
+		};
+/* End XCBuildConfiguration section */
+
+/* Begin XCConfigurationList section */
+		ECF0CA8F2DB14BDE002FAE4E /* Build configuration list for PBXProject "Projet_dev_mobile_V1" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				ECF0CAC02DB14BDF002FAE4E /* Debug */,
+				ECF0CAC12DB14BDF002FAE4E /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		ECF0CABD2DB14BDF002FAE4E /* Build configuration list for PBXNativeTarget "Projet_dev_mobile_V1" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				ECF0CABE2DB14BDF002FAE4E /* Debug */,
+				ECF0CABF2DB14BDF002FAE4E /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		ECF0CAC22DB14BDF002FAE4E /* Build configuration list for PBXNativeTarget "Projet_dev_mobile_V1Tests" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				ECF0CAC32DB14BDF002FAE4E /* Debug */,
+				ECF0CAC42DB14BDF002FAE4E /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		ECF0CAC52DB14BDF002FAE4E /* Build configuration list for PBXNativeTarget "Projet_dev_mobile_V1UITests" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				ECF0CAC62DB14BDF002FAE4E /* Debug */,
+				ECF0CAC72DB14BDF002FAE4E /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+/* End XCConfigurationList section */
+
+/* Begin XCRemoteSwiftPackageReference section */
+		EC1D8EE62DB9695300547C68 /* XCRemoteSwiftPackageReference "firebase-ios-sdk" */ = {
+			isa = XCRemoteSwiftPackageReference;
+			repositoryURL = "https://github.com/firebase/firebase-ios-sdk";
+			requirement = {
+				kind = upToNextMajorVersion;
+				minimumVersion = 11.12.0;
+			};
+		};
+/* End XCRemoteSwiftPackageReference section */
+
+/* Begin XCSwiftPackageProductDependency section */
+		EC1D8EE72DB9695300547C68 /* FirebaseAnalytics */ = {
+			isa = XCSwiftPackageProductDependency;
+			package = EC1D8EE62DB9695300547C68 /* XCRemoteSwiftPackageReference "firebase-ios-sdk" */;
+			productName = FirebaseAnalytics;
+		};
+		EC1D8EE92DB9695300547C68 /* FirebaseAnalyticsOnDeviceConversion */ = {
+			isa = XCSwiftPackageProductDependency;
+			package = EC1D8EE62DB9695300547C68 /* XCRemoteSwiftPackageReference "firebase-ios-sdk" */;
+			productName = FirebaseAnalyticsOnDeviceConversion;
+		};
+		EC1D8EEB2DB9695300547C68 /* FirebaseAnalyticsWithoutAdIdSupport */ = {
+			isa = XCSwiftPackageProductDependency;
+			package = EC1D8EE62DB9695300547C68 /* XCRemoteSwiftPackageReference "firebase-ios-sdk" */;
+			productName = FirebaseAnalyticsWithoutAdIdSupport;
+		};
+		EC1D8EED2DB9695300547C68 /* FirebaseAppCheck */ = {
+			isa = XCSwiftPackageProductDependency;
+			package = EC1D8EE62DB9695300547C68 /* XCRemoteSwiftPackageReference "firebase-ios-sdk" */;
+			productName = FirebaseAppCheck;
+		};
+		EC1D8EEF2DB9695300547C68 /* FirebaseCore */ = {
+			isa = XCSwiftPackageProductDependency;
+			package = EC1D8EE62DB9695300547C68 /* XCRemoteSwiftPackageReference "firebase-ios-sdk" */;
+			productName = FirebaseCore;
+		};
+		EC1D8EF12DB9695300547C68 /* FirebaseDatabase */ = {
+			isa = XCSwiftPackageProductDependency;
+			package = EC1D8EE62DB9695300547C68 /* XCRemoteSwiftPackageReference "firebase-ios-sdk" */;
+			productName = FirebaseDatabase;
+		};
+		EC1D8EF32DB9695300547C68 /* FirebaseDynamicLinks */ = {
+			isa = XCSwiftPackageProductDependency;
+			package = EC1D8EE62DB9695300547C68 /* XCRemoteSwiftPackageReference "firebase-ios-sdk" */;
+			productName = FirebaseDynamicLinks;
+		};
+		EC1D8EF52DB9695300547C68 /* FirebaseFirestore */ = {
+			isa = XCSwiftPackageProductDependency;
+			package = EC1D8EE62DB9695300547C68 /* XCRemoteSwiftPackageReference "firebase-ios-sdk" */;
+			productName = FirebaseFirestore;
+		};
+		EC1D8EF72DB9695300547C68 /* FirebaseFirestoreCombine-Community */ = {
+			isa = XCSwiftPackageProductDependency;
+			package = EC1D8EE62DB9695300547C68 /* XCRemoteSwiftPackageReference "firebase-ios-sdk" */;
+			productName = "FirebaseFirestoreCombine-Community";
+		};
+		EC1D8EF92DB9695300547C68 /* FirebaseFunctions */ = {
+			isa = XCSwiftPackageProductDependency;
+			package = EC1D8EE62DB9695300547C68 /* XCRemoteSwiftPackageReference "firebase-ios-sdk" */;
+			productName = FirebaseFunctions;
+		};
+		EC1D8EFB2DB9695300547C68 /* FirebaseFunctionsCombine-Community */ = {
+			isa = XCSwiftPackageProductDependency;
+			package = EC1D8EE62DB9695300547C68 /* XCRemoteSwiftPackageReference "firebase-ios-sdk" */;
+			productName = "FirebaseFunctionsCombine-Community";
+		};
+		EC1D8EFD2DB9695300547C68 /* FirebaseInAppMessaging-Beta */ = {
+			isa = XCSwiftPackageProductDependency;
+			package = EC1D8EE62DB9695300547C68 /* XCRemoteSwiftPackageReference "firebase-ios-sdk" */;
+			productName = "FirebaseInAppMessaging-Beta";
+		};
+		EC1D8EFF2DB9695300547C68 /* FirebaseInstallations */ = {
+			isa = XCSwiftPackageProductDependency;
+			package = EC1D8EE62DB9695300547C68 /* XCRemoteSwiftPackageReference "firebase-ios-sdk" */;
+			productName = FirebaseInstallations;
+		};
+		EC1D8F012DB9695400547C68 /* FirebaseMLModelDownloader */ = {
+			isa = XCSwiftPackageProductDependency;
+			package = EC1D8EE62DB9695300547C68 /* XCRemoteSwiftPackageReference "firebase-ios-sdk" */;
+			productName = FirebaseMLModelDownloader;
+		};
+		EC1D8F032DB9695400547C68 /* FirebaseMessaging */ = {
+			isa = XCSwiftPackageProductDependency;
+			package = EC1D8EE62DB9695300547C68 /* XCRemoteSwiftPackageReference "firebase-ios-sdk" */;
+			productName = FirebaseMessaging;
+		};
+		EC1D8F052DB9695400547C68 /* FirebasePerformance */ = {
+			isa = XCSwiftPackageProductDependency;
+			package = EC1D8EE62DB9695300547C68 /* XCRemoteSwiftPackageReference "firebase-ios-sdk" */;
+			productName = FirebasePerformance;
+		};
+		EC1D8F072DB9695400547C68 /* FirebaseRemoteConfig */ = {
+			isa = XCSwiftPackageProductDependency;
+			package = EC1D8EE62DB9695300547C68 /* XCRemoteSwiftPackageReference "firebase-ios-sdk" */;
+			productName = FirebaseRemoteConfig;
+		};
+		EC1D8F092DB9695400547C68 /* FirebaseStorage */ = {
+			isa = XCSwiftPackageProductDependency;
+			package = EC1D8EE62DB9695300547C68 /* XCRemoteSwiftPackageReference "firebase-ios-sdk" */;
+			productName = FirebaseStorage;
+		};
+		EC1D8F0B2DB9695400547C68 /* FirebaseStorageCombine-Community */ = {
+			isa = XCSwiftPackageProductDependency;
+			package = EC1D8EE62DB9695300547C68 /* XCRemoteSwiftPackageReference "firebase-ios-sdk" */;
+			productName = "FirebaseStorageCombine-Community";
+		};
+		EC1D8F0D2DB9695400547C68 /* FirebaseVertexAI */ = {
+			isa = XCSwiftPackageProductDependency;
+			package = EC1D8EE62DB9695300547C68 /* XCRemoteSwiftPackageReference "firebase-ios-sdk" */;
+			productName = FirebaseVertexAI;
+		};
+/* End XCSwiftPackageProductDependency section */
+	};
+	rootObject = ECF0CA8C2DB14BDE002FAE4E /* Project object */;
+}
